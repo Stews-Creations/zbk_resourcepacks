@@ -38,6 +38,15 @@
         },
         {
             "type": "bitmap",
+            "file": "zbk:font/hud/grenade_widows.png",
+            "ascent": -52,
+            "height": 8,
+            "chars": [
+                "\ue003"
+            ]
+        },
+        {
+            "type": "bitmap",
             "file": "zbk:font/hud/blast_furnace.png",
             "ascent": -33,
             "height": 14,
@@ -173,6 +182,33 @@
         {
             "type": "reference",
             "id": "minecraft:default"
+        },
+        {
+            "type": "bitmap",
+            "file": "zbk:font/hud/perk_deadshot.png",
+            "ascent": 8,
+            "height": 69,
+            "chars": [
+                "\ue036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "zbk:font/hud/perk_electric_cherry.png",
+            "ascent": 8,
+            "height": 69,
+            "chars": [
+                "\ue037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "zbk:font/hud/perk_widows_wine.png",
+            "ascent": 8,
+            "height": 69,
+            "chars": [
+                "\ue038"
+            ]
         }
     ]
 }

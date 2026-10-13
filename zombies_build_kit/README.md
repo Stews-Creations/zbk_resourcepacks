@@ -24,13 +24,17 @@ The Death Machine uses the updated six-barrel geometry through `models/item/guns
 
 ## Perk machine models
 
-The seven cabinet models use item IDs `zbk:map_elements/perks/<perk>` and geometry under `models/item/map_elements/perks/`. These are separate from the `zbk:perks/<perk>` bottle items. The matching datapack supplies placement, barrier collision, purchases, and deletion, while old block machines remain supported.
+The ten cabinet models use item IDs `zbk:map_elements/perks/<perk>` and geometry under `models/item/map_elements/perks/`. These are separate from the `zbk:perks/<perk>` bottle items. The matching datapack supplies placement, barrier collision, purchases, and deletion, while old block machines remain supported. Deadshot Daiquiri (`deadshot`), Widow's Wine (`widows_wine`), and Electric Cherry (`electric_cherry`) also have bottle items and HUD icons. Their HUD and item icons share continuous gold shield borders. The matching datapack grants all three through Player Tools and Wunderfizz. Deadshot also supports cabinet purchases and non-explosive gun headshots; Electric Cherry supports purchases and reload/downed stun waves. Widow's Wine gameplay is not implemented.
 
 The runtime JSON and textures are exported from Blockbench projects. Authoring projects and export scripts are not distributed.
 
 The authoring projects trace each cabinet in image coordinates, with the left of the artwork at low X. Minecraft draws a north face with the left of its texture at high X, so the exporter mirrors every cabinet across X=8. Raised panels, signs, and lettering then sit over the matching cabinet artwork. Fixed display transforms are measured on the mirrored source before simplification, so placement stays centered on the footprint.
 
-The exporter simplifies all seven cabinets:
+Deadshot Daiquiri has a tapered blood-red cabinet, dark tarnished metal lid and lower trim, muted olive-green side panels, a recessed dispenser, and a raised target badge beside its margarita glass. The glass uses sixteen bowl levels with five depth bands per level to round both its profile and footprint. Its rim has a dark burgundy drink surface and a blood-stained metal edge. Dried blood, grime, and scratches cover the cabinet, bowl, and target badge. Cabinet sides and rear use plain material regions without repeating the front lettering or dispenser.
+
+Widow's Wine and Electric Cherry trace their own front-on artwork. Their solid cabinets and raised controls have opaque backing beneath transparent artwork pixels, including across simplified contour slabs. Side, top, and bottom faces use opaque materials wherever their original UV rectangles crossed transparent background. The web wings, crown spikes, base web, Electric Cherry sign frame, and Deadshot target badge retain transparent front and back cutouts. The three new cabinets have vented rear service panels with steel frames. Electric Cherry uses four short brushed-metal feet and metal cabinet sides instead of stretched front-artwork samples. Electric Cherry has metal foot sides and a thin metal sign rim with finer contour steps; the printed sign artwork stays on the front and rear faces. These decorative panels do not define the footprint used to center a cabinet on its marker.
+
+The exporter simplifies all ten cabinets:
 
 - Adjacent contour slices merge into slabs that enclose their source slices. A slab's outline varies by at most 0.25 model units, or 0.4 units on parts without artwork. Curves are deliberately stepped to reduce rendering cost.
 - Slab UVs follow the source projection. Slices merge only while the artwork stays within about 2.5 texels of its traced position; otherwise they remain separate.
@@ -50,8 +54,11 @@ The exporter simplifies all seven cabinets:
 | Quick Revive | 116 | 589 |
 | Mule Kick | 133 | 641 |
 | Der Wunderfizz | 271 | 1341 |
+| Deadshot Daiquiri | 131 | 587 |
+| Widow's Wine | 128 | 341 |
+| Electric Cherry | 186 | 663 |
 
-Perk textures live in `textures/item/map_elements/perks/` and are registered in the item atlas. Each cabinet has one artwork texture, `<perk>_1.png`, cropped to the texels its model uses. Juggernog also keeps its small palette, `juggernog_0.png`. All seven cabinets share one material atlas, `perk_materials.png`. Every texture has power-of-two sides of at most 1024 pixels, which keeps mipmapping available for the whole item atlas. Texels outside the traced artwork take the color of the nearest traced texel, so slab edges and mipmaps do not pick up the blank background.
+Perk textures live in `textures/item/map_elements/perks/` and are registered in the item atlas. Each cabinet has one artwork texture, `<perk>_1.png`, cropped to the texels its model uses. Juggernog also keeps its small palette, `juggernog_0.png`. All ten cabinets share one material atlas, `perk_materials.png`. Deadshot additionally uses `deadshot_3.png` for its opaque blood-stained cabinet materials, with continuous UVs across the tapered body. Every texture has power-of-two sides of at most 1024 pixels, which keeps mipmapping available for the whole item atlas. Texels outside the traced artwork take the color of the nearest traced texel, so slab edges and mipmaps do not pick up the blank background. The Deadshot Daiquiri, Widow's Wine, and Electric Cherry textures keep an alpha channel for their cutout panels.
 
 Wunderfizz's frame and base use dark aged metal with muted brushed-steel trim from the shared material atlas. Its orb artwork, blue badge, and brass platform retain their original materials. Its curved surfaces keep the source model's disabled directional face shading.
 
@@ -82,7 +89,7 @@ Model paths below are relative to `assets/zbk/models/`.
 | --- | --- |
 | `item/guns/` | `pistols`, `submachine_guns`, `assault_rifles`, `shotguns`, `light_machine_guns`, `sniper_rifles`, and `launchers`; Ray Gun in `wonder_weapons`, Death Machine and its shared geometry in `special` |
 | `wall/guns/` | Wall-buy gun models grouped by the same weapon types |
-| `item/special_equipment/` | Grenade, Monkey Bomb variants, Trip Mine variants, and Rocket Shield parts, charges, and HUD models |
+| `item/special_equipment/` | Grenade, Widow's Wine grenade and red spider pickup, Monkey Bomb variants, Trip Mine variants, and Rocket Shield parts, charges, and HUD models |
 | `item/powerups/` | Powerup drops and their HUD models |
 | `item/perks/` | Perk item models |
 | `item/melee/` | Knife, Bowie Knife, and puncher |
@@ -95,6 +102,16 @@ Item definitions under `assets/zbk/items/` follow the same categories, without t
 Install the matching datapack with these item IDs. Previously saved items using old IDs must be recreated; reload resources with F3+T and rebuild placed displays through their owning system.
 
 Custom model overrides must use these categorized paths. The base pack Vivecraft overlay mirrors the held-gun paths so its transforms apply to the same models.
+
+## Perk bottles and HUD icons
+
+The nine perks use beveled shield icons under `textures/item/perks/<perk>.png`. Deadshot uses a gray target silhouette, Electric Cherry uses lightning cherries on teal, and Widow's Wine uses a red spider on charcoal. Their bottle models use the corresponding `<perk>_bottle.png` label and material atlases: olive Deadshot, red Electric Cherry, and black Widow's Wine glass. Item IDs are `zbk:perks/deadshot`, `zbk:perks/electric_cherry`, and `zbk:perks/widows_wine`. These models are used by Wunderfizz; the GUI view retains the perk shield like the older bottles.
+
+HUD textures under `textures/font/hud/` retain the existing 24 x 138 canvas, icon baseline, and fixed-width font anchors. `font/hud.json` registers Deadshot, Electric Cherry, and Widow's Wine as U+E036 through U+E038. Icons appear in acquisition order; the matching datapack still caps ownership at four.
+
+Widow's Wine uses `zbk:special_equipment/widows_grenade` for its thrown projectile and `zbk:special_equipment/widows_spider` for the red grenade-refill pickup. Their models and textures live under `item/special_equipment/`. The grenade has a dark burgundy and charcoal body with silver webs and metal hardware; the pickup is a transparent red spider sprite with a blue particle halo supplied by the datapack. Temporary zombie web displays use the vanilla cobweb block model without placing blocks.
+
+The grenade HUD switches to `textures/font/hud/grenade_widows.png` (U+E003) while Widow's Wine is owned. It renders at 8 pixels high (60% larger than the normal glyph), with a two-pixel left offset that preserves the count and surrounding HUD positions. The datapack dims it at zero charges in both HUD layouts.
 
 ## Texture organization
 
