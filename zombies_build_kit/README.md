@@ -105,7 +105,9 @@ Custom model overrides must use these categorized paths. The base pack Vivecraft
 
 ## Perk bottles and HUD icons
 
-The nine perks use beveled shield icons under `textures/item/perks/<perk>.png`. Deadshot uses a gray target silhouette, Electric Cherry uses lightning cherries on teal, and Widow's Wine uses a red spider on charcoal. Their bottle models use the corresponding `<perk>_bottle.png` label and material atlases: olive Deadshot, red Electric Cherry, and black Widow's Wine glass. Item IDs are `zbk:perks/deadshot`, `zbk:perks/electric_cherry`, and `zbk:perks/widows_wine`. These models are used by Wunderfizz; the GUI view retains the perk shield like the older bottles.
+All nine `zbk:perks/<perk>` items use the same six-piece bottle shape and display transforms. Held items and Wunderfizz previews show the labeled glass bottle. The inventory view shows the shield icon from `textures/item/perks/<perk>.png`. Each 512 x 512 `<perk>_bottle.png` atlas supplies the label, glass body, neck, and cap.
+
+Juggernog uses red glass, Double Tap amber, Mule Kick olive green, Quick Revive blue, Speed Cola bright green, and Stamina Up orange. Each label carries the perk's name and shield. Deadshot Daiquiri, Electric Cherry, and Widow's Wine retain their olive, red, and black finishes.
 
 HUD textures under `textures/font/hud/` retain the existing 24 x 138 canvas, icon baseline, and fixed-width font anchors. `font/hud.json` registers Deadshot, Electric Cherry, and Widow's Wine as U+E036 through U+E038. Icons appear in acquisition order; the matching datapack still caps ownership at four.
 
