@@ -1,0 +1,201 @@
+{
+  "credit": "Original ZBK gap geometry; custom generated ember material",
+  "ambientocclusion": false,
+  "textures": {
+    "ember": "zbk_der_eisendrache:quest/bows/fire/circle_ember",
+    "particle": "zbk_der_eisendrache:quest/bows/fire/circle_ember"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        8,
+        14.4,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#ember",
+          "uv": [
+            0.08,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#ember",
+          "uv": [
+            0.08,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        8
+      ],
+      "to": [
+        8,
+        14.4,
+        16
+      ],
+      "faces": {
+        "south": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            0.08,
+            8.0,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            0.08,
+            15.92,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            8.0,
+            8.0,
+            15.92
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#ember",
+          "uv": [
+            15.92,
+            8.0,
+            8.0,
+            15.92
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        8,
+        8
+      ],
+      "to": [
+        16,
+        14.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            0.08,
+            0.08,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            0.08,
+            0.08,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            0.08,
+            15.92,
+            8.0
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            8.0,
+            0.08,
+            15.92
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#ember",
+          "uv": [
+            8.0,
+            8.0,
+            0.08,
+            15.92
+          ],
+          "tintindex": 0
+        }
+      }
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  }
+}

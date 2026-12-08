@@ -1,16 +1,16 @@
 {
   "pack": {
-    "description": "ZBK Nacht der Untoten | ZBK resource pack v${version}",
+    "description": "ZBK Nacht der Untoten | ZBK resource pack v0.0.0-dev",
     "min_format": [
-      88,
-      0
+      97,
+      1
     ],
     "max_format": [
-      88,
-      0
+      97,
+      1
     ]
   },
   "zbk": {
-    "version": "${version}"
+    "version": "0.0.0-dev"
   }
 }

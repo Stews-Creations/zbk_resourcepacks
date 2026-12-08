@@ -1,16 +1,16 @@
 {
   "pack": {
-    "description": "ZBK Der Eisendrache Vivecraft Overlay | ZBK resource pack v${version} | Optional Vivecraft bow transforms",
+    "description": "ZBK Der Eisendrache Vivecraft Overlay | ZBK resource pack v0.0.0-dev | Optional Vivecraft bow transforms",
     "min_format": [
-      88,
-      0
+      97,
+      1
     ],
     "max_format": [
-      88,
-      0
+      97,
+      1
     ]
   },
   "zbk": {
-    "version": "${version}"
+    "version": "0.0.0-dev"
   }
 }

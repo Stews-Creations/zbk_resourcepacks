@@ -12,7 +12,7 @@
 		{
 			"from": [4, -4, 6],
 			"to": [12, 8, 10],
-			"shade": false,
+			"shade_direction_override": "up",
 			"rotation": {
 				"angle": 0,
 				"axis": "y",

@@ -2,6 +2,8 @@
 
 This optional map resource pack supplies Nacht der Untoten audio and assets under the `zbk_nacht_der_untoten` namespace. It requires the matching ZBK base pack datapack and resource pack.
 
+Targets Minecraft Java 26.3, resource format 97.1. Source packs display `0.0.0-dev`; release packaging stamps the selected version.
+
 ## Installation
 
 Enable `Zombies Build Kit Base` below `ZBK Nacht der Untoten`. Keep unrelated map packs disabled for the world. Refresh client resources with F3+T after replacing either pack.

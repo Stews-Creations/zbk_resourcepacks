@@ -2,6 +2,8 @@
 
 This optional resource pack supplies Vivecraft bow transforms for the Der Eisendrache bow models. It depends on `ZBK Der Eisendrache`, `Zombies Build Kit Base`, and the matching datapacks.
 
+Targets Minecraft Java 26.3, resource format 97.1. Source packs display `0.0.0-dev`; release packaging stamps the selected version.
+
 ## Installation
 
 Enable this overlay above `ZBK Der Eisendrache`, the base pack Vivecraft overlay, and the base pack and map resource packs. The overlay includes only map bow model overrides; the DE map pack owns their textures, item definitions, and non-VR models. Refresh resources with F3+T after replacing files.

@@ -76,8 +76,7 @@
             16.0
           ]
         }
-      },
-      "shade": true
+      }
     },
     {
       "from": [
@@ -136,8 +135,7 @@
             16.0
           ]
         }
-      },
-      "shade": true
+      }
     },
     {
       "from": [
@@ -205,8 +203,7 @@
             16.0
           ]
         }
-      },
-      "shade": true
+      }
     },
     {
       "from": [
@@ -265,8 +262,7 @@
             16.0
           ]
         }
-      },
-      "shade": true
+      }
     },
     {
       "from": [
@@ -335,7 +331,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -414,7 +409,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -493,7 +487,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -572,7 +565,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -651,7 +643,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -730,7 +721,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -809,7 +799,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -888,7 +877,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -967,7 +955,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -1046,7 +1033,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -1125,7 +1111,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -1204,7 +1189,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,
@@ -1283,7 +1267,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           4.68,
@@ -1362,7 +1345,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           11.32,
@@ -1441,7 +1423,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           7.99926982,
@@ -1520,7 +1501,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.00101584,
@@ -1599,7 +1579,6 @@
           ]
         }
       },
-      "shade": true,
       "rotation": {
         "origin": [
           8.0,

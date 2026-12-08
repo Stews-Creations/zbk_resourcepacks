@@ -16,6 +16,8 @@ Do not advance world manifests or root workspace pins for routine development co
 
 ## Install
 
+The base, Nacht, and Der Eisendrache resource packs and both Vivecraft overlays target Minecraft Java 26.3, resource format 97.1.
+
 ### Play a released ZBK map
 
 Download the map's world file and follow its installation instructions. The world file includes its required resource pack content, so players do not need to download any resource packs separately. The optional Vivecraft overlay is a separate download for players who want its held-weapon transforms.
@@ -759,7 +761,7 @@ The base pack sound catalog is [`assets/zbk/sounds.json`](zombies_build_kit/asse
 
 [Release Core resource packs](.github/workflows/release-core-packs.yml) publishes a GitHub release with `zombies_build_kit-<tag>.zip` and `zombies_build_kit_vivecraft_overlay-<tag>.zip`. Start it manually from `main` with a `vMAJOR.MINOR.PATCH` tag such as `v1.0.1`; running it with an existing tag rebuilds that revision.
 
-Pack versions are not stored in the repository. Each tracked `pack.mcmeta` carries the `${version}` placeholder, and `.github/scripts/package_packs.py` replaces it with the tag's version and writes a matching `VERSION` file into each ZIP. Run the script locally with `python .github/scripts/package_packs.py --output output/dist` for a `0.0.0-dev` build, or add `--tag v1.0.1` to stamp a version.
+Source packs display `0.0.0-dev` when loaded directly from the repository. Each tracked `pack.mcmeta` carries this development version, and `.github/scripts/package_packs.py` replaces it with the tag's version and writes a matching `VERSION` file into each ZIP. Run the script locally with `python .github/scripts/package_packs.py --output output/dist` for a `0.0.0-dev` build, or add `--tag v1.0.1` to stamp a version.
 
 ## License and credit
 
